@@ -19,8 +19,11 @@ export class LandingPage {
     }
 
     async goToMemberPortalLoginPage(): Promise<LoginPage> {
-        await this.loginOrRegister.click();
         await this.memberPortalLogin.click();
-        return new LoginPage(this.page);
+        await this.page.screenshot({ path: 'debug_after_memberPortalLogin.png' });
+        console.log('Current URL after memberPortalLogin click:', this.page.url());
+        const loginPage = new LoginPage(this.page);
+        await loginPage.memberPortalRegister.waitFor();
+        return loginPage;
     }
 }

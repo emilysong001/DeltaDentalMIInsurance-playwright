@@ -1,4 +1,5 @@
 import { Page, Locator } from '@playwright/test';
+import {RegisterPage} from "./RegisterPage";
 
 export class LoginPage {
     readonly page: Page;
@@ -16,7 +17,7 @@ export class LoginPage {
         this.login = page.locator('//input[@type="submit"]');
         this.alertErrorMessage = page.locator("//p[contains(@class, \'okta-form-input-error\') and @role=\'alert\']");
         this.errorMessage = page.locator("//div[contains(@class,'okta-form-infobox-error') and @role='alert']/p");
-        this.memberPortalRegister = page.locator('#landingLink2');
+        this.memberPortalRegister = page.locator('//a[@id="landingLink2"]');
     }
 
     async loginApplicationWithEmptyUserNamePassword() {
@@ -43,5 +44,6 @@ export class LoginPage {
 
     async goToMemberPortalRegisterPage() {
         await this.memberPortalRegister.click();
+        return new RegisterPage(this.page);
     }
 }

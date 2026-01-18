@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
-import { LandingPage } from './page-objects/LandingPage';
-import { LoginPage } from './page-objects/LoginPage';
+import { LandingPage } from '../page-objects/LandingPage';
+import { LoginPage } from '../page-objects/LoginPage';
 
 test.describe('Login Error Validation', () => {
     let landingPage: LandingPage;
