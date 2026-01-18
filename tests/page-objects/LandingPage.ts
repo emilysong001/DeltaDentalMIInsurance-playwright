@@ -15,7 +15,7 @@ export class LandingPage {
     }
 
     async goTo() {
-        await this.page.goto('/');
+        await this.page.goto("" );
     }
 
     async goToMemberPortalLoginPage(): Promise<LoginPage> {
