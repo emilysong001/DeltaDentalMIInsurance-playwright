@@ -26,18 +26,4 @@ test.describe('Login Error Validation', () => {
         expect(actual).toEqual(expected);
     });
 
-    // const credentials = [
-    //     { invalidUserName: 'b@gmail.com', invalidPassword: '123' },
-    //     { invalidUserName: 'acbcdf', invalidPassword: 'a123' },
-    // ];
-    //
-    // for (const credential of credentials) {
-    //     test(`Login with invalid email and password: ${credential.invalidUserName}`, async () => {
-    //         await loginPage.loginApplicationWithInvalidUserName(credential.invalidUserName, credential.invalidPassword);
-    //         const actual = await loginPage.getErrorMessage();
-    //         console.log(actual);
-    //         const expected = 'The username or password you entered is incorrect. If you continue to see this message, your account may be locked. Please contact Customer Service for assistance.';
-    //         expect(actual).toEqual(expected);
-    //     });
-    // }
 });

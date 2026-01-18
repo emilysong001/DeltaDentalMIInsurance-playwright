@@ -1,3 +1,4 @@
+
 import { Page, Locator } from "@playwright/test";
 import { AbstractComponent } from "../abstractComponents/AbstractComponent";
 
@@ -6,7 +7,7 @@ export class EPODentistResultPage extends AbstractComponent {
 
     constructor(page: Page) {
         super(page);
-        this.searchResults = page.locator("(//div[@class='col-md-12']/h3)[1]");
+        this.searchResults = page.locator(".col-md-12 h3").first();
     }
 
     async loadingEPODentistResultPage() {

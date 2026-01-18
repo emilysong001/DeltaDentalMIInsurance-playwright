@@ -25,12 +25,12 @@ export class RegisterPage extends AbstractComponent {
         this.lastName = page.locator("#lastName");
         this.lastNameLabel = page.getByText("Last Name", { exact: true });
         this.ssn = page.locator("#memberIdentifier");
-        this.ssnLabel = page.getByText("Social Security Number or Member ID of Subscriber", { exact: true });
+        this.ssnLabel = page.locator("//label[@for='memberIdentifier']");
         this.dateOfBirth = page.locator("#dateOfBirth");
-        this.dateOfBirthLabel = page.getByText("Date of Birth", { exact: true });
+        this.dateOfBirthLabel = page.locator("//label[@for='dateOfBirth']");
         this.selectMemberTypeDropdown = page.locator("#abde3102fb52-1");
         this.selectMemberTypeOptionSpouse = page.locator("#abde3102fb52-1 span:has-text('Spouse')");
-        this.selectMemberTypeLabel = page.getByText("Select Member Type", { exact: true });
+        this.selectMemberTypeLabel = page.locator("//label[@aria-label='Select Member Type']");
         this.proceedToRegisterButton = page.locator("#memvalidationBtn1");
         this.errorMessage = page.locator(".api-error-mesg");
         this.alrtErrorMessage = page.locator("(//div[@class='alert alert-danger'])[1]");

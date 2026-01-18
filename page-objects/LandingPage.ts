@@ -1,5 +1,6 @@
-import { Page, Locator } from '@playwright/test';
-import { LoginPage } from './LoginPage';
+import {Locator, Page} from '@playwright/test';
+import {LoginPage} from './LoginPage';
+import {FindDentistPage} from "./FindDentistPage";
 
 export class LandingPage {
     readonly page: Page;
@@ -25,5 +26,10 @@ export class LandingPage {
         const loginPage = new LoginPage(this.page);
         await loginPage.memberPortalRegister.waitFor();
         return loginPage;
+    }
+
+    async goToFindADentistPage(): Promise<FindDentistPage> {
+        await this.findADentist.click();
+        return new FindDentistPage(this.page);
     }
 }

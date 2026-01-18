@@ -34,17 +34,4 @@ test.describe('Register Error Validation', () => {
         expect(actualAlertMessage).toBe(expectedAlertMessage);
     });
 
-    // const invalidRegisterData = [
-    //     { fName: "Emily", lName: "Song", ssn: "123", dob: "10/20/2000" },
-    // ];
-    //
-    // for (const data of invalidRegisterData) {
-    //     test(`Verify register with invalid information: ${data.fName}`, async () => {
-    //         await registerPage.registerNewAccountWithInvalidInformation(data.fName, data.lName, data.ssn, data.dob);
-    //         const actual = await registerPage.getErrorMessage();
-    //         console.log(actual);
-    //         const expected = "Please fill in all required details";
-    //         expect(actual).toBe(expected);
-    //     });
-    // }
 });
