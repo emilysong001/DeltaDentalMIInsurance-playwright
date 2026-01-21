@@ -1,14 +1,14 @@
-import { test, expect } from '@playwright/test';
-import { LandingPage } from '../page-objects/LandingPage';
-import { FindDentistPage } from '../page-objects/FindDentistPage';
-import { EPODentistPage } from '../page-objects/EPODentistPage';
+import {test, expect} from '@playwright/test';
+import {LandingPage} from '../page-objects/LandingPage';
+import {FindDentistPage} from '../page-objects/FindDentistPage';
+import {EPODentistPage} from '../page-objects/EPODentistPage';
 
 test.describe('Search EPO Dentist', () => {
     let landingPage: LandingPage;
     let findDentistPage: FindDentistPage;
     let epoDentistPage: EPODentistPage;
 
-    test.beforeEach(async ({ page }) => {
+    test.beforeEach(async ({page}) => {
         landingPage = new LandingPage(page);
         await landingPage.goTo();
         findDentistPage = await landingPage.goToFindADentistPage();
@@ -24,9 +24,9 @@ test.describe('Search EPO Dentist', () => {
     });
 
     const searchCredentials = [
-        { zipCode: "48375", city: "Novi", state: "Michigan", maximumDistance: 5, numberOfResults: "50" },
-        { zipCode: "48374", city: "Farmington", state: "Michigan", maximumDistance: 3, numberOfResults: "100" },
-        { zipCode: " ", city: "Novi", state: "Michigan", maximumDistance: 5, numberOfResults: "50" },
+        {zipCode: "48375", city: "Novi", state: "Michigan", maximumDistance: 5, numberOfResults: "50"},
+        {zipCode: "48374", city: "Farmington", state: "Michigan", maximumDistance: 3, numberOfResults: "100"},
+        {zipCode: " ", city: "Novi", state: "Michigan", maximumDistance: 5, numberOfResults: "50"},
     ];
 
     for (const credentials of searchCredentials) {
@@ -39,8 +39,8 @@ test.describe('Search EPO Dentist', () => {
     }
 
     const dentistNameCredentials = [
-        { dentistLastName: "Lin" },
-        { dentistLastName: "Song" }
+        {dentistLastName: "Lin"},
+        {dentistLastName: "Song"}
     ];
 
     for (const credentials of dentistNameCredentials) {

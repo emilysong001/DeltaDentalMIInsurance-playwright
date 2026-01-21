@@ -1,6 +1,6 @@
-import { Page, Locator } from "@playwright/test";
-import { AbstractComponent } from "../abstractComponents/AbstractComponent";
-import { EPODentistResultPage } from "./EPODentistResultPage";
+import {Page, Locator} from "@playwright/test";
+import {AbstractComponent} from "../abstractComponents/AbstractComponent";
+import {EPODentistResultPage} from "./EPODentistResultPage";
 
 export class EPODentistPage extends AbstractComponent {
     readonly zipCode: Locator;
@@ -24,7 +24,7 @@ export class EPODentistPage extends AbstractComponent {
         this.maximumDistance = page.locator("#MaxMile");
         this.numberOfResults = page.locator("#MaxQuantity");
         this.dentistLastName = page.locator("#DentistLastName");
-        this.searchButton = page.getByRole('button', { name: 'Search' });
+        this.searchButton = page.getByRole('button', {name: 'Search'});
         this.errorMessage1 = page.locator(".validation-summary-errors ul li:nth-child(1)");
         this.errorMessage2 = page.locator(".validation-summary-errors ul li:nth-child(2)");
         this.errorMessage3 = page.locator(".validation-summary-errors ul li:nth-child(3)");
@@ -36,7 +36,8 @@ export class EPODentistPage extends AbstractComponent {
 
     async searchWithBasicCredentials(zipCode: string, city: string, state: string, maximumDistance: number, numberOfResults: string) {
         await this.zipCode.fill(zipCode);
-        await this.city.fill(city);
+        await this.enterText(this.city, city);
+        // await this.city.fill(city);
         await this.selectFromDropdownByText(this.state, state);
         await this.selectFromDropdownByIndex(this.maximumDistance, maximumDistance);
         await this.selectFromDropdownByValue(this.numberOfResults, numberOfResults);
