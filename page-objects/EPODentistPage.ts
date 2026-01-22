@@ -1,8 +1,8 @@
 import {Page, Locator} from "@playwright/test";
-import {AbstractComponent} from "../abstractComponents/AbstractComponent";
+import {BasePage} from "../abstractComponents/BasePage";
 import {EPODentistResultPage} from "./EPODentistResultPage";
 
-export class EPODentistPage extends AbstractComponent {
+export class EPODentistPage extends BasePage {
     readonly zipCode: Locator;
     readonly address: Locator;
     readonly city: Locator;

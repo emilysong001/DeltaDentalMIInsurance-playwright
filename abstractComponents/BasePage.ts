@@ -1,6 +1,6 @@
 import {Page, Locator} from "@playwright/test";
 
-export class AbstractComponent {
+export class BasePage {
     readonly page: Page;
 
     constructor(page: Page) {

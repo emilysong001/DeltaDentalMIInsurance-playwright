@@ -1,8 +1,8 @@
 import { Page, Locator } from "@playwright/test";
-import { AbstractComponent } from "../abstractComponents/AbstractComponent";
+import { BasePage } from "../abstractComponents/BasePage";
 import { EPODentistPage } from "./EPODentistPage";
 
-export class FindDentistPage extends AbstractComponent {
+export class FindDentistPage extends BasePage {
     readonly findADentistArrow: Locator;
     readonly ppo: Locator;
     readonly deltaCareUSA: Locator;

@@ -1,7 +1,7 @@
 import { Page, Locator } from "@playwright/test";
-import { AbstractComponent } from "../abstractComponents/AbstractComponent";
+import { BasePage } from "../abstractComponents/BasePage";
 
-export class RegisterPage extends AbstractComponent {
+export class RegisterPage extends BasePage {
     readonly firstName: Locator;
     readonly firstNameLabel: Locator;
     readonly lastName: Locator;

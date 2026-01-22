@@ -1,8 +1,8 @@
 
 import { Page, Locator } from "@playwright/test";
-import { AbstractComponent } from "../abstractComponents/AbstractComponent";
+import { BasePage } from "../abstractComponents/BasePage";
 
-export class EPODentistResultPage extends AbstractComponent {
+export class EPODentistResultPage extends BasePage {
     readonly searchResults: Locator;
 
     constructor(page: Page) {
