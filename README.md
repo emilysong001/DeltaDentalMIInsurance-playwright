@@ -53,7 +53,7 @@ The project follows the Page Object Model (POM) design pattern.
 ```
 .
 ├── abstractComponents/  # Reusable UI components
-│   └── AbstractComponent.ts
+│   └── BasePage.ts
 ├── page-objects/        # Page Object classes
 │   ├── EPODentistPage.ts
 │   ├── EPODentistResultPage.ts
